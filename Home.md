@@ -12,4 +12,4 @@
 * ## [GitHub Profile](https://github.com/Vanshsharma75)
 
 ***
-* ## [Resume link](https://drive.google.com/file/d/1DsfIgC2fDNAKo5UrgZdgDJk_N4JCs_ne/view?usp=drive_link)
+* ## [Resume link](https://drive.google.com/file/d/1PgFdo-YeDcpnFOKncnBkxdM_ioxN_bcL/view?usp=drive_link)
